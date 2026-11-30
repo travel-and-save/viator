@@ -1,2 +1,5 @@
-# viator
-Viator Promo Codes, Coupons &amp; Travel Discounts up to 50% – Independent travel planning, sightseeing tours, attraction tickets, excursions and worldwide booking tips 
+# Viator Travel & Save
+
+https://travel-and-save.github.io/viator/
+
+35 HTML pages, 34 languages, local PNG banners. Independent affiliate guide.

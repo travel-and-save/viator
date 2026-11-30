@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://travel-and-save.github.io/viator/sitemap.xml
